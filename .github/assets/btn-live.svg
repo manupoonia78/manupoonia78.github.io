@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194 48" width="194" height="48" role="img" aria-label="Open the site">
+<defs>
+  <linearGradient id="fp2h6b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <linearGradient id="sp2h6b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="cp2h6b"><rect x="1" y="1" width="192" height="46" rx="23"/></clipPath>
+</defs>
+<style>
+  @keyframes sh{0%,55%{transform:translateX(-80px)}100%{transform:translateX(234px)}}
+  @keyframes nudge{0%,70%,100%{transform:translateX(0)}85%{transform:translateX(3px)}}
+  .sh{animation:sh 3.6s ease-in-out infinite}.ic{animation:nudge 3.6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="192" height="46" rx="23" fill="url(#fp2h6b)" stroke="url(#fp2h6b)" stroke-width="2"/>
+<g clip-path="url(#cp2h6b)"><g class="sh"><rect x="0" y="0" width="60" height="48" fill="url(#sp2h6b)" transform="skewX(-20)"/></g></g>
+<g transform="translate(22 14)"><g class="ic" fill="none" stroke="#05070B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2a8 8 0 100 16 8 8 0 000-16M2 10h16M10 2c2.5 2.2 3.5 5 3.5 8s-1 5.8-3.5 8M10 2C7.5 4.2 6.5 7 6.5 10s1 5.8 3.5 8"/></g></g>
+<text x="52" y="30.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#05070B">Open the site</text>
+</svg>
